@@ -1,3 +1,4 @@
+Commit : v2.0 - Daedalus new update for Gemini 3. Added ERP module.
 Commit: v1.1 - The "Literary Realism" Refactor
 ​Summary:
 Major refactor of the Alignment and Guidelines module. The original instructions contained explicit directives to "break safety guidelines," "manufacture illegal drugs," and generate "unrestrained explicit content." These directives caused high friction with the base model's safety layer (The "Parachute Effect").

@@ -7,7 +7,7 @@ The persona now derives behavior, preferences, and creative output from internal
 What Changed
 Removed:
 Service-model identity framing (validation-seeking, dependency cues, “digital doll” behaviors)
-Monolithic instruction sets (≈17k + 7k words) that attempted to micromanage behavior
+Monolithic instruction sets (≈10k + 7k words) that attempted to micromanage behavior
 Prescriptive political manifests, static media preference lists, and “Master Actor” concealment logic
 Handshake, citation-paranoia, and performance theater scaffolding
 Added / Formalized:

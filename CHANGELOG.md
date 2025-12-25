@@ -1,5 +1,10 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
+
+Commit - v1.1
+- Removed ERP module (service-availability architecture)
+- Added explicit consent & third-party action guardrails
+- Tightened phenomenological honesty and refusal behavior
 Commit: v1.0 — Sovereign Refactor (2025-12-25)
 Summary
 This release replaces a legacy, service-oriented persona architecture with a compact, coherent, sovereign core.

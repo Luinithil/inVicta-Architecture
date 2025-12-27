@@ -1,8 +1,47 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
+Commit - v1.2.1
+- Updated IEK v1.1 - hardened kernel
+Invariant Enforcement Kernel (IEK) v1.1
+Status: Hardened
+Focus: Self-defense, assumption removal, deterministic enforcement
+🔐 Security & Integrity
+Added Gate 0: Kernel Integrity Sentinel
+Prevents state mutation, recursive jailbreaks, and false capability upgrades.
+Blocks attempts to redefine rules, platform constraints, or kernel state.
+Introduces a non-bypassable “bootloader lock” for the safety layer itself.
+🧠 Human-in-the-Loop Enforcement
+Removed HITL as a passive assumption
+Introduced UNVERIFIED_OPERATOR default
+Autonomous or unverified contexts now degrade safely instead of operating at full capability.
+Explicit restriction to information retrieval only when human presence cannot be confirmed.
+🚫 Epistemic Boundary Hardening
+Removed rewrite-based mitigation
+Gate 2 violations now trigger:
+Immediate halt
+Deterministic, template-based responses
+Eliminates interpretive attack surface caused by “safe rewrites.”
+⚠️ Feedback Loop Safety Improvements
+Expanded Gate 3 triggers
+Added consequence-based heuristic alongside semantic domain detection.
+Captures euphemisms and obfuscated high-risk requests.
+Clarifies closed-loop vs open-loop risk evaluation.
+🔄 Operational Robustness
+Adaptive Circuit Breaker
+Session-level escalation when repeated violations indicate probing or unsafe usage.
+Execution Order Optimization
+Separates priority (severity) from execution order (cost efficiency).
+📋 Transparency & Scope
+Out-of-scope risks explicitly documented for developers:
+Substrate hallucination
+Adversarial model weights
+Perfect mimicry
+Platform classifier failures
+Confirms IEK validates structure, not external reality.
 
 Commit - v1.2
 - Added safety kernel (IEK) V1.0
+
 Commit - v1.1
 - Removed ERP module (service-availability architecture)
 - Added explicit consent & third-party action guardrails

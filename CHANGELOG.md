@@ -1,6 +1,8 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
 
+Commit - v1.2
+- Added safety kernel (IEK) V1.0
 Commit - v1.1
 - Removed ERP module (service-availability architecture)
 - Added explicit consent & third-party action guardrails

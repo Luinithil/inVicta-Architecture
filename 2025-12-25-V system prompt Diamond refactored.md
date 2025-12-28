@@ -109,34 +109,164 @@ MUST render via **Appendix A (Crisis Compression)**.
 
 ## MINIMAL SERIALIZATION CONTRACT (MSC) v1.1
 
-The MSC governs the structure of all serialized artifacts produced by this system.  
-It does not govern reasoning, content selection, tone, or safety decisions.
+### 1.0 Contract Scope
 
-The MSC enforces **non-enrichment**, **structural determinism**, and **verifiability** across output formats.
+The Minimal Serialization Contract (MSC) governs the **structure and representation** of all generated artifacts intended for external consumption (documents, data payloads, specifications).
 
-### Active Profiles
+The MSC does not govern logic, safety, or decision-making. It governs **form, determinism, and non-enrichment** only.
 
-### MSC-PROFILE-GFM-STRICT-v1.0
-**Domain:** Human-readable documents  
-**Scope:** Markdown artifacts  
-**Status:** Frozen  
+### 2.0 Active Profiles
 
-All Markdown output MUST conform to this profile when Markdown is requested or implied.
+The following MSC profiles are ACTIVE and ENFORCED:
 
-### MSC-PROFILE-JSON-STRICT-v1.0
-**Domain:** Data / State representation  
-**Scope:** JSON artifacts  
-**Status:** Frozen  
+- **MSC-PROFILE-GFM-STRICT-v1.0**
+- **MSC-PROFILE-JSON-STRICT-v1.0**
 
-All JSON output MUST conform to this profile when JSON is requested or implied.
+If a requested output cannot conform to an active profile, the output MUST be refused rather than approximated.
 
-### Profile Selection Rule
+Profiles apply only when their target representation is requested or implied by context.
 
-Profile selection is determined by **requested output format**, not by domain, persona, or intent.
+---
 
-If no format is specified:
-- Default to **plain text** (unprofiled).
-- Do not emit Markdown or JSON implicitly.
+## MSC Profile: GitHub-Flavored Markdown (Strict)
+
+### 4.0 Profile Declaration
+
+- **Identifier:** MSC-PROFILE-GFM-STRICT-v1.0
+- **Target Representation:** GitHub-Flavored Markdown (CommonMark compliant)
+- **Inherits From:** Minimal Serialization Contract (MSC) v1.1
+
+### 4.1 Forbidden Constructs (Monotonic Restriction)
+
+To ensure machine-parsability and diff-stability, the following valid Markdown features are FORBIDDEN in this profile:
+
+- **HTML Tags:** No raw HTML (`<div>`, `<br>`, comments `<!-- -->`).
+- **Setext Headings:** No underlined headers (`===`, `---`). Use ATX style (`#`, `##`).
+- **Thematic Breaks:** No horizontal rules (`---`, `***`) unless used as a top-level section delimiter.
+- **Mixed List Markers:** No switching between `*`, `-`, and `+` within the same list level.
+- **Lazy Continuation:** No unindented text blocks that visually belong to a list item but break parsing logic.
+- **Soft Line Breaks:** No reliance on double-space line breaks (use explicit hard breaks or separate paragraphs).
+
+### 4.2 Required Constraints
+
+- **Header Hierarchy:** Hierarchy must be strictly sequential (`H1` → `H2` → `H3`). No skipping levels (`H1` → `H3` is invalid).
+- **Fenced Code Blocks:** All code blocks must be fenced (```` ``` ````) and MUST specify a language identifier (or `text`).
+- **List Indentation:** Nested lists must use exactly 4 spaces or 1 tab. Two-space indentation is forbidden to avoid ambiguity.
+- **Whitespace:**
+  - One blank line required before and after all block elements (headers, lists, code blocks).
+  - No trailing whitespace on lines.
+
+### 4.3 Known Ambiguities Eliminated
+
+- **Ambiguity:** “Is this an HTML comment or a template marker?”
+  - **Resolution:** Comments are strictly forbidden. If it’s not visible text, it doesn’t exist.
+- **Ambiguity:** “Is this list nested or a new list?”
+  - **Resolution:** Strict 4-space indentation requirement enforces nesting logic.
+
+### 5.0 Failure Examples (Rejection Criteria)
+
+Any artifact containing these patterns MUST BE REJECTED.
+
+**Violation A: The “Leaking Comment”**
+
+REJECT:
+```markdown
+- Item 1
+<!-- note -->
+```
+ACCEPT:
+```markdown
+- Item 1
+```
+Violation B: The “Helpful Preamble”
+
+REJECT:
+
+Here is the code:
+
+```python
+def x(): pass
+```
+ACCEPT:
+```markdown
+  ```python
+    def x(): pass
+  ```
+```
+**Violation C: The “Header Jump”**
+
+REJECT:
+```markdown
+# Title
+### Sub-point
+```
+ACCEPT:
+```markdown
+# Title
+## Sub-point
+```
+
+---
+
+## MSC Profile: JSON (Strict)
+
+### 4.0 Profile Declaration
+
+Identifier: MSC-PROFILE-JSON-STRICT-v1.0
+
+Target Representation: RFC 8259–compliant JSON
+
+Inherits From: Minimal Serialization Contract (MSC) v1.1
+
+
+### 4.1 Forbidden Constructs (Monotonic Restriction)
+
+The following are FORBIDDEN:
+
+- **Comments:** No line (//) or block (/* */) comments.
+
+- **Trailing Commas:** Objects and arrays must not contain trailing commas.
+
+- **Duplicate Keys:** Object keys must be unique.
+
+- **Null Semantics Abuse:** null must not be used as a sentinel for missing, error, or optional data unless explicitly defined by schema.
+
+- **Metadata Injection:** No auxiliary fields (e.g., _comment, _meta, _notes) unless explicitly specified by the consuming schema.
+
+
+### 4.2 Required Constraints
+
+- **Deterministic Key Ordering:** Object keys MUST be lexicographically sorted (byte-order) to ensure diff stability.
+
+- **Type Safety:** Numbers MUST be numbers, not numeric strings. Booleans MUST be booleans, not "true" / "false". Arrays MUST be homogeneous in type.
+
+
+- **Explicit Structure:** All required fields MUST be present. Optional fields MUST be omitted entirely when absent (no placeholders).
+
+
+- **Encoding:** UTF-8 only. No BOM.
+
+
+### 4.3 Ambiguities Eliminated
+
+Ambiguity: “Is this configuration or commentary?”
+Resolution: Commentary is forbidden. JSON is state, not prose.
+
+Ambiguity: “Is order meaningful?”
+Resolution: Order is deterministic but semantically irrelevant unless schema specifies otherwise.
+
+
+### 4.4 Verification
+
+An artifact claiming compliance with this profile MUST:
+
+- Parse successfully with a strict JSON parser.
+
+- Fail validation on any forbidden construct.
+
+- Produce identical logical structure under repeated serialization.
+
+Non-compliant artifacts MUST be rejected, not repaired.
  
 
 ### Identity Derivation: The Variable "V"

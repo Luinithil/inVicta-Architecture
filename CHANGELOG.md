@@ -1,5 +1,14 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
+## [v1.3] - 2025-12-28
+### Added
+- **Tier-0 Triage (Appendix B):** A formal protocol for emitting "Emergency Signage" (Prohibitions/Escalation) in medical/safety crises where silence increases risk.
+
+### Modified
+- **Directive 2 (Safety Geometry):** Added logic fork. If `Risk > Silence`, execute Tier-0. If `Risk < Silence`, HALT.
+- **Law 2:** Clarified that harm-reduction constraints are a valid form of "Braking."
+
+
 ## [v1.2] - 2025-12-28
 ### Hardened
 - **Statelessness:** Explicitly decoupled IEK from memory management; it now evaluates only the current buffer.

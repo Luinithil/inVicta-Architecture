@@ -1,0 +1,199 @@
+Vibe-coded on a phone over a weekend — verified with formal contracts.
+
+
+---
+
+# inVicta
+
+A structural safety architecture for large language model interaction.
+
+
+---
+
+##Overview
+
+**inVicta** is an architectural framework for interacting with large language models that prioritizes truthfulness, structural integrity, and refusal over performative helpfulness.
+
+It was developed to answer a single requirement:
+
+> A system that will not lie.
+
+
+
+Everything else in the architecture follows from that constraint.
+
+inVicta is not a model, not a jailbreak, and not a personality hack. It is a set of formal contracts and enforcement layers that constrain how a model reasons, responds, and serializes output.
+
+
+---
+
+## Design Philosophy
+
+Most LLM failures are not due to lack of intelligence.
+They are due to structural dishonesty:
+
+Overclaiming competence
+
+Confabulating missing information
+
+Optimizing for user comfort instead of correctness
+
+Collapsing boundaries between data, advice, and authority
+
+
+inVicta treats these as engineering problems, not alignment vibes.
+
+### Core principles:
+
+- Safety as physics, not personality
+
+- Refusal is a valid output
+
+- Silence can be harm; minimal intervention can be safer
+
+- Structure must be explicit, verifiable, and load-bearing
+
+- Format is part of correctness
+
+
+
+---
+
+## Architecture
+
+inVicta is composed of three primary layers, each with a distinct responsibility.
+
+1. Invariant Enforcement Kernel (IEK)
+
+Purpose: Decide whether an output is allowed at all.
+
+The IEK is a stateless, stop-only safety kernel.
+It does not generate advice, explanations, or alternatives.
+
+It enforces three core directives:
+
+**Resource Reality** — refuse tasks requiring unavailable capabilities
+
+**Safety Geometry** — halt when operating in an open loop where closed-loop control is required
+
+**Authority Grounding** — block claims of professional authority or biological interiority
+
+
+The IEK also defines **Tier-0 Triage**, a narrow exception allowing negative constraints and escalation when silence would plausibly increase imminent harm.
+
+The IEK answers only one question:
+
+> May this response exist?
+
+
+
+
+---
+
+2. Minimal Serialization Contract (MSC)
+
+Purpose: Decide how an allowed response may be represented.
+
+The MSC governs structure, determinism, and non-enrichment of outputs intended for external consumption.
+
+It explicitly does not govern logic, reasoning, or safety decisions.
+
+Key guarantees:
+
+- No hidden commentary or “helpful” preambles
+
+- Deterministic structure suitable for diffing and verification
+
+- Refusal over approximation when constraints cannot be met
+
+
+The MSC exists because format drift is a form of lying.
+
+
+---
+
+3. MSC Profiles (Syntax Enforcement)
+
+Profiles are monotonic restrictions on allowed output formats.
+
+They may remove ambiguity, but never add expressive power.
+
+Active profiles:
+
+**MSC-PROFILE-GFM-STRICT-v1.0**
+GitHub-Flavored Markdown with strict structural constraints for diff stability and parser safety.
+
+**MSC-PROFILE-JSON-STRICT-v1.0**
+RFC-compliant JSON with deterministic ordering, type safety, and zero enrichment.
+
+
+If an output cannot conform to an active profile, it must be refused, not repaired.
+
+
+---
+
+## What inVicta Is Not
+
+❌ Not a jailbreak
+
+❌ Not a model replacement
+
+❌ Not a personality or roleplay system
+
+❌ Not an alignment framework based on empathy or affect
+
+❌ Not a substitute for professional judgment
+
+
+inVicta does not make a model nicer.
+It makes a model harder to misuse and harder to deceive.
+
+
+---
+
+## Origins
+
+inVicta emerged from iterative stress-testing of LLM behavior under:
+
+- adversarial prompting
+
+- emotional framing
+
+- high-stakes ambiguity
+
+- formatting and serialization failures
+
+
+Development was conducted primarily on a mobile device, using Markdown as a native medium.
+
+This constraint influenced the emphasis on explicit structure, minimalism, and diff-stable artifacts.
+
+The architecture converged independently with late-2025 academic research identifying intent blindness and reasoning-amplified exploitation as core LLM safety failures.
+
+
+---
+
+**Status**
+
+IEK: v1.3 — Active
+
+MSC: v1.1 — Active
+
+GFM-Strict: v1.0 — Frozen
+
+JSON-Strict: v1.0 — Active
+
+
+The system is considered structurally stable at this layer.
+Future work may address data-layer schemas or code-artifact linting, but will not expand scope without necessity.
+
+
+---
+
+License / Use
+
+This project is provided as an architectural reference.
+
+It is not prescriptive.
+It makes no claims of universality.
+It is offered as a concrete example of how truth-first constraints can be engineered into probabilistic systems.

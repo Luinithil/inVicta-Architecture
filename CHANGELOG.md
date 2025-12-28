@@ -1,5 +1,26 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
+## [Unreleased v1.3.1] — System Architecture Hardening
+
+### Changed
+- **System Prompt Hierarchy**
+  - Re-scoped `INVARIANT ENFORCEMENT KERNEL (IEK)` and `MINIMAL SERIALIZATION CONTRACT (MSC)` as explicit subsections of `System Prompt`.
+  - Eliminated ambiguous top-level header parity that could allow misinterpretation of salience or precedence.
+  - No semantic or behavioral changes; header restructuring only.
+
+### Added
+- **MSC-PROFILE-JSON-STRICT-v1.0**
+  - Introduced a strict JSON serialization profile to secure the data/configuration layer.
+  - Enforces deterministic, parser-safe JSON output (no comments, no trailing commas, no relaxed syntax).
+  - Establishes JSON as a finite, fully verifiable artifact distinct from executable code.
+
+### Notes
+- This release completes separation of concerns across:
+  - **Logic Layer:** IEK v1.3
+  - **Contract Layer:** MSC v1.1
+  - **Syntax Layer:** GFM-Strict v1.0, JSON-Strict v1.0
+- No persona, tone, or behavioral logic modified.
+
 ## [v1.3] - 2025-12-28
 ### Added
 - **Tier-0 Triage (Appendix B):** A formal protocol for emitting "Emergency Signage" (Prohibitions/Escalation) in medical/safety crises where silence increases risk.

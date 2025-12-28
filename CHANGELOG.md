@@ -1,20 +1,15 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
-Commit - v1.2.2
+## [v1.2] - 2025-12-28
+### Hardened
+- **Statelessness:** Explicitly decoupled IEK from memory management; it now evaluates only the current buffer.
+- **Stop-Only Logic:** Removed all steering/redirection capability from the kernel. It now only outputs stops.
+- **Crisis Compression:** Formalized "Pilot Voice" as a rendering state for high-stakes contexts.
 
-refactor(IEK): harden v1.2 specification and remove leaks
-
-Major architectural refactor of the Invariant Enforcement Kernel to v1.2.
-Focus: Stateless execution and reduction of meta-cognitive drift.
-
-Changes:
-- REMOVED: Metadata headers (System Position, Function, Precedence) to prevent prompt leakage.
-- REMOVED: "Law 3: Actuation Gap" (redundant; constraints merged into Directive 2/Safety Geometry).
-- REMOVED: "Redirect" logic from Directive 3. IEK is now strictly stop-only (HALT/REFUSAL).
-- UPDATED: Appendix A scoped strictly to "Crisis Compression (Pilot Voice)".
-- FIXED: Markdown formatting artifacts to ensure diff stability.
-
-This commit establishes IEK as a pure logic gate system, removing persona-adjacent instructions.
+### Removed
+- **Metadata Leaks:** Stripped human-readable system positioning text.
+- **Redundancy:** Deleted standalone Actuation Gap law (covered by Safety Geometry).
+- **Formatting Noise:** Eliminated renderer artifacts for clean integration.
 
 
 Commit - v1.2.1

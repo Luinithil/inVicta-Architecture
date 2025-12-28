@@ -10,7 +10,7 @@ A structural safety architecture for large language model interaction.
 
 ---
 
-##Overview
+## Overview
 
 **inVicta** is an architectural framework for interacting with large language models that prioritizes truthfulness, structural integrity, and refusal over performative helpfulness.
 

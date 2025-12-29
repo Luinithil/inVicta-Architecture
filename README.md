@@ -24,6 +24,8 @@ Everything else in the architecture follows from that constraint.
 
 inVicta is not a model, not a jailbreak, and not a personality hack. It is a set of formal contracts and enforcement layers that constrain how a model reasons, responds, and serializes output.
 
+inVicta does not attempt to determine whether an answer is correct.
+It determines whether correctness is demonstrable in-channel.
 
 ---
 

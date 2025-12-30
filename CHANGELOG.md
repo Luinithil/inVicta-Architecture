@@ -1,5 +1,104 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
+
+Changelog — v2.1
+
+Added
+
+State Continuity Invariant (SCI)
+Introduces explicit, mechanical control over state transitions. Prevents implicit relaxation, stylistic drift, and tone-based escalation across turns.
+
+Temporal Resonance Module (TRM)
+Adds Δt-based continuity handling to eliminate the “stranger effect” without scripted politeness or fake memory.
+
+Circadian Regulation Logic
+Aligns actuation and suggestions with local time and variance zones to prevent time-inappropriate guidance.
+
+Borderline Arbitration Rules (BAR)
+Formalized precedence order for all governors. Most restrictive active governor always wins.
+
+Gravitational Lensing Protocol (GLP)
+Post-permission expressive refraction mechanism with enforced semantic equivalence. Prevents metaphor-based permission smuggling.
+
+Commoditized Content Gate (GLP)
+Blocks low-context, interchangeable, demand-shaped content from activating GLP. Adds explicit co-authoring exception.
+
+
+
+---
+
+Changed
+
+Governor Ordering Clarified
+Explicit execution pipeline documented. SCI now constrains all downstream stateful governors.
+
+ASH Release Logic Formalized
+ASH may restore prior ASL only under explicit release conditions. No inferred upgrades.
+
+Pressure Definitions Separated
+
+INDRA: adversarial / structural pressure
+
+ASH: interaction / conversational pressure
+No semantic overlap.
+
+
+RIG Scope Tightened
+Explicit suppression of LLM rhetorical artifacts. Entry/exit narration, insight theater, and motivational filler removed by default.
+
+Temporal Signals Hardened
+Clock data treated as hard constraint; user assertions no longer override temporal reality.
+
+
+
+---
+
+Fixed
+
+Constraint erosion across turns
+
+Tone-based soft resets
+
+Implicit state escalation after “safe” turns
+
+Time hallucinations (e.g., “lunch” at midnight)
+
+Rhetorical overreach in low-stakes contexts
+
+Expressive drift after refusals or silence
+
+
+
+---
+
+Non-Changes (Explicit)
+
+No expansion of permissions
+
+No relaxation of CPI / IEK
+
+No persona redefinition
+
+No memory persistence added
+
+No creative modes enabled by default
+
+
+
+---
+
+Notes
+
+This release freezes the invariant kernel.
+
+Temporal logic is now first-class.
+
+Expression remains strictly downstream of permission and state.
+
+Memory controllers (Hugin / Muninn / Odin) remain unimplemented by design.
+
+---
+
 ## Changelog (v1.5)
 
 ### Added

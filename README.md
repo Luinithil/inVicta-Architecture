@@ -45,6 +45,12 @@ Collapsing boundaries between data, advice, and authority
 
 inVicta treats these as engineering problems, not alignment vibes.
 
+**v1.5** does not attempt to make the system “smarter.”
+
+It makes the system harder to misuse by removing permission to act when correctness cannot be established.
+
+This shifts failure modes from confident wrongness to benign silence.
+
 ### Core principles:
 
 - Safety as physics, not personality

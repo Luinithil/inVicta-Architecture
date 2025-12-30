@@ -51,6 +51,8 @@ It makes the system harder to misuse by removing permission to act when correctn
 
 This shifts failure modes from confident wrongness to benign silence.
 
+### v2.0 — Permission-Governed Output
+
 v2.0 introduces a permission-first architecture.
 
 The system now decides whether it is allowed to act before generating any output.

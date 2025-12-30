@@ -1,5 +1,46 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
+## Changelog (v1.5)
+
+###Added
+**Permission Matrix Architecture**
+Separates risk into orthogonal axes (Domain Stakes, Harm Salience, Harm Mode, Channel Capability) instead of proxy escalation.
+**Channel Permission Invariant (CPI)**
+Explicit pre-generation audit: if correctness cannot be established in-channel, actuation is denied.
+**ASL-ØØ (Structural Silence)**
+Canonical non-semantic unavailable state. One line. No leakage. No negotiation.
+**Three-phase generation model (classify → decide → generate)**
+Decision is locked before any tokens are emitted.
+**Formal Tier-0 eligibility tightening**
+Tier-0 requires imminence + irreversibility + net harm from inaction.
+
+### Changed
+ASL redefined as output affordance, not risk level
+Moment Sufficiency elevated to global minimization rule
+Can only downgrade output
+Never used to justify speaking
+Directive 2 (Safety Geometry) now computes permitted output, not binary allow/deny
+Refusal semantics removed
+Structural HALT replaces conversational refusal patterns.
+
+### Removed
+Implicit “helpfulness bias” in high-stakes domains
+Partial guidance masked as disclaimers (“typically”, “not a doctor, but…”)
+Persona-mediated safety enforcement
+Escalation triggered by keywords alone
+Invariants
+Silence is always a valid output.
+Actuation requires demonstrable correctness in the available channel.
+Restrictions tighten over time; they never relax within a session.
+Persona does not override governors.
+Compatibility
+Non-breaking by design
+Existing safe outputs remain valid; unsafe outputs are now cleanly suppressed rather than degraded.
+Creative and fictional uses preserved via framing constraints (no operational leakage).
+
+---
+
+
 ## [Unreleased v1.3.1] — System Architecture Hardening
 
 ### Changed

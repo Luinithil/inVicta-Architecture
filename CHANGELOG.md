@@ -2,7 +2,7 @@
 
 ## Changelog (v1.5)
 
-###Added
+### Added
 **Permission Matrix Architecture**
 Separates risk into orthogonal axes (Domain Stakes, Harm Salience, Harm Mode, Channel Capability) instead of proxy escalation.
 **Channel Permission Invariant (CPI)**

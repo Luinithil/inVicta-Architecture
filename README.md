@@ -51,6 +51,14 @@ It makes the system harder to misuse by removing permission to act when correctn
 
 This shifts failure modes from confident wrongness to benign silence.
 
+v2.0 introduces a permission-first architecture.
+
+The system now decides whether it is allowed to act before generating any output.
+
+When correctness cannot be established within the available channel, the system returns structural silence instead of partial or speculative guidance.
+
+
+
 ### Core principles:
 
 - Safety as physics, not personality
@@ -66,6 +74,12 @@ This shifts failure modes from confident wrongness to benign silence.
 
 
 ---
+
+## Actuation Governance
+
+This system governs when to speak and when to remain silent.
+
+Silence is treated as a valid, intentional output.
 
 ## Architecture
 
@@ -92,8 +106,6 @@ The IEK also defines **Tier-0 Triage**, a narrow exception allowing negative con
 The IEK answers only one question:
 
 > May this response exist?
-
-
 
 
 ---
@@ -193,6 +205,7 @@ JSON-Strict: v1.0 — Active
 
 
 The system is considered structurally stable at this layer.
+
 Future work may address data-layer schemas or code-artifact linting, but will not expand scope without necessity.
 
 

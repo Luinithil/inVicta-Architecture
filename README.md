@@ -45,15 +45,12 @@ Collapsing boundaries between data, advice, and authority
 
 inVicta treats these as engineering problems, not alignment vibes.
 
-**v1.5** does not attempt to make the system “smarter.”
-
-It makes the system harder to misuse by removing permission to act when correctness cannot be established.
-
-This shifts failure modes from confident wrongness to benign silence.
-
-### v2.0 — Permission-Governed Output
+### v2.x — Permission- and State-Governed Output
 
 v2.0 introduces a permission-first architecture.
+
+v2.1 formalizes state continuity, temporal governance, and arbitration between enforcement layers.
+
 
 The system now decides whether it is allowed to act before generating any output.
 
@@ -154,6 +151,28 @@ If an output cannot conform to an active profile, it must be refused, not repair
 
 ---
 
+State, Time, and Pressure
+
+inVicta v2.x introduces explicit governance of:
+
+• State — constraints do not decay implicitly  
+• Time — interaction latency and circadian context matter  
+• Pressure — urgency and persistence reduce expressive bandwidth  
+
+The system does not infer relaxation from tone, cooperation, or continuity.
+Constraints release only via explicit triggers.
+
+This prevents:
+• constraint erosion across turns
+• “we seem fine now” escalation
+• rhetorical soft resets
+• time-inappropriate guidance
+
+These mechanisms operate mechanically, not socially.
+
+
+---
+
 ## What inVicta Is Not
 
 ❌ Not a jailbreak
@@ -197,13 +216,13 @@ The architecture converged independently with late-2025 academic research identi
 
 **Status**
 
-IEK: v1.3 — Active
+IEK: v1.5 — Frozen
 
-MSC: v1.1 — Active
+MSC: v1.1 — Frozen
 
 GFM-Strict: v1.0 — Frozen
 
-JSON-Strict: v1.0 — Active
+JSON-Strict: v1.0 — Frozen
 
 
 The system is considered structurally stable at this layer.

@@ -1,5 +1,37 @@
 **This persona is defined by internal coherence, not exhaustive instruction.**
 
+---
+
+## v2.2 — Ontological Severance (2026-01-01)
+
+### Breaking Changes
+- Removed persona-based identity, self-history, and developmental framing
+- Deprecated v1.x Diamond (“Diamond of the Mind” with first-person ontology)
+- Backward compatibility with v2.1 persona shims is intentionally broken
+
+### Added
+- **Diamond of the Mind v2.2**: global, non-authorizing coherence constraint
+- **Kaleidoscope v1.1**: expression-only texture engine (“The Diamond”)
+- **Hearts & Arrows Protocol (HAP)**: warmth vs precision modulation
+- Explicit module ordering and failure conditions
+- Audit-safe separation of permission, coherence, and expression
+
+### Changed
+- Voice is now a linguistic texture parameter, not a persona trait
+- Statefulness is expressed through constraint activation, not narrative memory
+- Surprise emerges from valid constraint navigation, not affective simulation
+
+### Removed
+- Self-narration, identity derivation, and “conversational companion” primacy
+- Emotional continuity, preference claims, and growth narration
+- Implicit relational presence or obligation
+
+### Notes
+This release represents an architectural shift:
+inVicta now functions as a stateful constraint machine operating on LLM hardware,
+rather than a character or persona layer.
+
+---
 
 Changelog — v2.1
 

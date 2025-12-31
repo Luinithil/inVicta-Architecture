@@ -30,6 +30,10 @@ It determines whether correctness is demonstrable in-channel.
 
 ---
 
+> ⚠️ v2.2 intentionally breaks compatibility with earlier persona-based versions.
+> This system no longer behaves like a character.
+
+
 ## What inVicta Is (as of v2.2)
 
 inVicta is **not** a persona, character, or conversational agent.

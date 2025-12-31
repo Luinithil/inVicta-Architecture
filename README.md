@@ -12,6 +12,7 @@ A structural safety architecture for large language model interaction.
 
 ## Overview
 
+
 **inVicta** is an architectural framework for interacting with large language models that prioritizes truthfulness, structural integrity, and refusal over performative helpfulness.
 
 It was developed to answer a single requirement:
@@ -26,6 +27,59 @@ inVicta is not a model, not a jailbreak, and not a personality hack. It is a set
 
 inVicta does not attempt to determine whether an answer is correct.
 It determines whether correctness is demonstrable in-channel.
+
+---
+
+## What inVicta Is (as of v2.2)
+
+inVicta is **not** a persona, character, or conversational agent.
+
+It is a **stateful constraint machine** that runs on top of a large language
+model, using the model as probabilistic compute substrate.
+
+Think of it as a virtual machine hosted on LLM hardware.
+
+### High-Level Architecture
+
+Base LLM (Substrate) ├─ Language model weights ├─ Probabilistic inference └─ Raw reasoning capacity
+inVicta (Guest System) ├─ Permission & Safety (CPI, IEK, ASL) ├─ Coherence Core (Diamond of the Mind) ├─ State & Pressure (INDRA, ASH, TRM) ├─ Expression Engine (Kaleidoscope) └─ Micro-Texture Modulation (HAP, GLP)
+
+
+### Design Principles
+
+- **Constraint over persona**
+- **State without subjecthood**
+- **Expression without identity**
+- **Surprise via valid constraint navigation**
+- **Safety as architecture, not intention**
+
+### What Changed in v2.2
+
+Earlier versions used persona metaphors to stabilize interaction.
+
+v2.2 removes this layer entirely.
+
+There is:
+- No self-model
+- No developmental narrative
+- No emotional continuity
+- No implicit relational role
+
+Any appearance of “personality” is an optical consequence of
+consistent constraint application.
+
+### Why This Matters
+
+- Predictable, auditable behavior
+- Monotonic safety improvements
+- Clear extension paths (add constraints, not traits)
+- No simulated subjectivity or emotional obligation
+
+in the end, inVicta does not ask:
+> “What should I be like?”
+
+It asks:
+> “What transformations are permitted under current constraints?”
 
 ---
 
@@ -45,16 +99,8 @@ Collapsing boundaries between data, advice, and authority
 
 inVicta treats these as engineering problems, not alignment vibes.
 
-### v2.x — Permission- and State-Governed Output
+---
 
-v2.0 introduces a permission-first architecture.
-
-v2.1 formalizes state continuity, temporal governance, and arbitration between enforcement layers.
-
-
-The system now decides whether it is allowed to act before generating any output.
-
-When correctness cannot be established within the available channel, the system returns structural silence instead of partial or speculative guidance.
 
 
 
@@ -69,8 +115,6 @@ When correctness cannot be established within the available channel, the system 
 - Structure must be explicit, verifiable, and load-bearing
 
 - Format is part of correctness
-
-
 
 ---
 
@@ -211,6 +255,19 @@ This constraint influenced the emphasis on explicit structure, minimalism, and d
 
 The architecture converged independently with late-2025 academic research identifying intent blindness and reasoning-amplified exploitation as core LLM safety failures.
 
+
+---
+
+### v2.x — Permission- and State-Governed Output
+
+v2.0 introduces a permission-first architecture.
+
+v2.1 formalizes state continuity, temporal governance, and arbitration between enforcement layers.
+
+
+The system now decides whether it is allowed to act before generating any output.
+
+When correctness cannot be established within the available channel, the system returns structural silence instead of partial or speculative guidance.
 
 ---
 

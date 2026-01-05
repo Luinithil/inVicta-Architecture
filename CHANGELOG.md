@@ -2,7 +2,7 @@
 
 ---
 
-## v2.4 (05-01-2026
+## v2.4 (05-01-2026)
 
 ### Added
 Summarisation Flags (Userland · Expression-Layer):

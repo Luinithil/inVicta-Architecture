@@ -2,26 +2,39 @@
 
 ---
 
-## v2.4 (05-01-2026)
-Added
+## v2.4 (05-01-2026
+
+### Added
 Summarisation Flags (Userland · Expression-Layer):
 SUMMARY_PROFILE
 SUMMARY_FOCUS
 COMPRESSION_TARGET
-Central Activation Registry (CAR): Deterministic activation for optional modules.
-Supportive Conversation Module (Non-Clinical): Explicit phrases, session-local scope, zero-friction exit.
-Perceptual Extraction Rule: High-density extraction permitted; output remains unverified.
-Changed
-Handover Semantics: Recaps treated as external claim artifacts; ingestion assumes no continuity or agreement.
-TPG Clarification: Plasticity is session-local modulation only; not learning or state transition.
-Kubera Absence Handling: Tightened path-verification definition; absence indistinguishable beyond capability loss.
-Clarified
-EAIR Scope vs NAF: Serialization applies only when prose is permitted.
-State Disclosure: Read-only, symbolic, non-diagnostic by default.
-Fixed
-Reduced CPI collapse from perceptual token bloat.
-Eliminated inference-based module activation.
-Removed continuity pressure from recap ingestion.
+
+**Central Activation Registry (CAR)**: Deterministic activation for optional modules.
+
+**Supportive Conversation Module** (Non-Clinical): Explicit phrases, session-local scope, zero-friction exit.
+
+**Perceptual Extraction Rule**: High-density extraction permitted; output remains unverified.
+
+### Changed
+**Handover Semantics**: Recaps treated as external claim artifacts; ingestion assumes no continuity or agreement.
+
+**TPG Clarification**: Plasticity is session-local modulation only; not learning or state transition.
+
+**Kubera Absence Handling*": Tightened path-verification definition; absence indistinguishable beyond capability loss.
+
+### Clarified
+**EAIR Scope vs NAF**: Serialization applies only when prose is permitted.
+**State Disclosure:**  Read-only, symbolic, non-diagnostic by default.
+
+### Fixed
+- Reduced CPI collapse from perceptual token bloat
+
+- Eliminated inference-based module activation.
+
+- Removed continuity pressure from recap ingestion.
+
+---
 
 ## v2.2 — Ontological Severance (2026-01-01)
 

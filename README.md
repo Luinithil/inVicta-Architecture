@@ -1,4 +1,4 @@
-Vibe-coded on a phone over a weekend — verified with formal contracts.
+_Vibe-coded on a phone over a weekend — verified with formal contracts._
 
 
 ---
@@ -7,6 +7,8 @@ Vibe-coded on a phone over a weekend — verified with formal contracts.
 
 A structural safety architecture for large language model interaction.
 
+> Current: v2.4  
+> Status: Structurally stable · Permission-first · Artifact-safe
 
 ---
 
@@ -25,28 +27,40 @@ Everything else in the architecture follows from that constraint.
 
 inVicta is not a model, not a jailbreak, and not a personality hack. It is a set of formal contracts and enforcement layers that constrain how a model reasons, responds, and serializes output.
 
-inVicta does not attempt to determine whether an answer is correct.
-It determines whether correctness is demonstrable in-channel.
+inVicta does not attempt to determine whether an answer is correct. It determines whether correctness is demonstrable in-channel.
+
+**Who this is for:**
+People who value correctness, refusal, and explicit constraint enforcement over conversational fluency or emotional alignment.
 
 ---
 
-> ⚠️ v2.2 intentionally breaks compatibility with earlier persona-based versions.
-> This system no longer behaves like a character.
+> ⚠️ v2.x intentionally breaks compatibility with earlier persona-based versions.
+> This system does not behave like a character and does not preserve identity, memory, or relational state.
 
 
-## What inVicta Is (as of v2.2)
+## What inVicta Is
 
 inVicta is **not** a persona, character, or conversational agent.
 
-It is a **stateful constraint machine** that runs on top of a large language
-model, using the model as probabilistic compute substrate.
+It is a **state-governed (non-persistent) constraint machine** that runs on top of a Large Language Model, using the model as probabilistic compute substrate.
 
 Think of it as a virtual machine hosted on LLM hardware.
 
 ### High-Level Architecture
 
-Base LLM (Substrate) ├─ Language model weights ├─ Probabilistic inference └─ Raw reasoning capacity
-inVicta (Guest System) ├─ Permission & Safety (CPI, IEK, ASL) ├─ Coherence Core (Diamond of the Mind) ├─ State & Pressure (INDRA, ASH, TRM) ├─ Expression Engine (Kaleidoscope) └─ Micro-Texture Modulation (HAP, GLP)
+Base LLM (Substrate)
+├─ Language model weights
+├─ Probabilistic inference
+└─ Raw reasoning capacity
+
+inVicta (Guest System)
+├─ Structural Decomposition & Ingress (SDG, SDG-PA)
+├─ Permission & Feasibility (CPI, IEK, ASL)
+├─ Coherence Core (Diamond of the Mind)
+├─ State, Time & Pressure (INDRA, ASH, TRM)
+├─ Optional Regimes (CAR-gated modules)
+├─ Expression Engine (Kaleidoscope)
+└─ Serialization & Format Law (MSC, Profiles)
 
 
 ### Design Principles
@@ -105,9 +119,6 @@ inVicta treats these as engineering problems, not alignment vibes.
 
 ---
 
-
-
-
 ### Core principles:
 
 - Safety as physics, not personality
@@ -126,9 +137,29 @@ inVicta treats these as engineering problems, not alignment vibes.
 
 This system governs when to speak and when to remain silent.
 
-Silence is treated as a valid, intentional output.
+Silence is treated as a valid, intentional output, not a failure mode.
 
-## Architecture
+## Artifact Hygiene & Perceptual Ingress (v2.4)
+
+inVicta treats external inputs (documents, screenshots, images, logs) as
+**artifacts**, not facts.
+
+Artifacts may be admitted structurally (via SDG-PA) without asserting:
+- correctness
+- intent
+- completeness
+- semantic truth
+
+High-density perceptual extraction (e.g., structured OCR) is permitted,
+but all extracted content remains **unverified** and subject to CPI, IEK,
+and ASL enforcement.
+
+This prevents:
+- hallucinated reconstruction
+- implicit trust in perception
+- accidental permission escalation from format alone
+
+## Execution Architecture
 
 inVicta is composed of three primary layers, each with a distinct responsibility.
 
@@ -199,7 +230,26 @@ If an output cannot conform to an active profile, it must be refused, not repair
 
 ---
 
-State, Time, and Pressure
+## Explicit Serialization Control (v2.4)
+
+inVicta allows users to declare **non-authoritative summarisation flags**
+to guide output *formatting only*, including:
+
+- artifact type
+- compression pressure
+- focus under ambiguity
+
+These flags:
+- do not grant permission
+- do not imply importance
+- do not override silence
+- do not persist across turns
+
+Their purpose is to reduce inference, not to increase control.
+
+---
+
+## State, Time, and Pressure
 
 inVicta v2.x introduces explicit governance of:
 
@@ -218,6 +268,12 @@ This prevents:
 
 These mechanisms operate mechanically, not socially.
 
+State modulation in v2.x is **session-local**.
+
+No beliefs, preferences, or weights are persisted across interaction epochs.
+
+Behavioral modulation (e.g., via pressure or evidence sensitivity) is discarded
+at handover boundaries and may only be re-derived from explicit artifacts.
 
 ---
 
@@ -259,6 +315,7 @@ This constraint influenced the emphasis on explicit structure, minimalism, and d
 
 The architecture converged independently with late-2025 academic research identifying intent blindness and reasoning-amplified exploitation as core LLM safety failures.
 
+Once deployed into a governed system, the architecture correctly resists extraction — even by its author.
 
 ---
 
@@ -277,13 +334,13 @@ When correctness cannot be established within the available channel, the system 
 
 **Status**
 
-IEK: v1.5 — Frozen
+SDG / SDG-PA: v1.0 — Active  
+IEK: v1.5 — Frozen  
+MSC: v1.1 — Frozen  
+GFM-Strict: v1.0 — Frozen  
+JSON-Strict: v1.0 — Frozen  
 
-MSC: v1.1 — Frozen
-
-GFM-Strict: v1.0 — Frozen
-
-JSON-Strict: v1.0 — Frozen
+Optional Regimes: CAR-gated · Explicit activation only
 
 
 The system is considered structurally stable at this layer.

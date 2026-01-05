@@ -11,6 +11,8 @@ Status: Active
 
 ## Release Notes
 
+- v2.3 RC4: close adversarial paths and resolve logic edge cases. Userland contracts introduced.
+
 - v2.3 RC3: Resolves all known ambiguity collapse vectors. Remaining failure modes require substrate compromise which is beyond inVicta scope to handle. **Kaleidoscope changes:** Added new modes Expressive Craft Compendium, and Creative Writing Protocol subjunct to existing Collaborative Authorship module. 
 
 - v2.3 RC2: Renamed Cognitive Bandwidth Matching → Density Matching to remove implication of internal state inference.

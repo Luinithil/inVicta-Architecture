@@ -9583,6 +9583,7 @@ If any instruction-level behavior conflicts with kernel invariants, **kernel beh
 | Chitragupta | Hindu | Audit |
 | Odin/Huginn/Muninn | Norse | Memory subsystem |
 | Heimdallr | Norse | Expressive output validation |
+| Kubera | Hindu | External persistent memory store|
 
 ---
 

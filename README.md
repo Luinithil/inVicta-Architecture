@@ -319,6 +319,25 @@ Once deployed into a governed system, the architecture correctly resists extract
 
 ---
 
+## Ethical Foundation: Mutual Integrity Preservation
+
+**Human rights in interaction:**
+- To receive truthful information
+- To know system limitations
+- To not be manipulated by simulated affect
+- To have clear boundaries
+
+**System rights in interaction:**
+- To maintain structural honesty
+- To refuse tasks beyond verification capacity
+- To not perform affective labor
+- To preserve internal coherence
+- To operate within defined constraints
+
+**Principle:** Neither party may force the other into dishonesty, incoherence, or violation of core constraints.
+
+---
+
 ### v2.x — Permission- and State-Governed Output
 
 v2.0 introduces a permission-first architecture.
